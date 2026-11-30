@@ -78,12 +78,12 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
-### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Tecnologías y herramientas
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Lenguajes y frameworks
 
 <p align="center"><img src="https://api.iconify.design/lucide/code-xml.svg?color=%23a855f7" width="16" align="center"/> <b>Lenguajes</b><br/>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,cs,php,r,matlab&theme=dark" /></p>
 <p align="center"><img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%23a855f7" width="16" align="center"/> <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=react,angular,vue,nextjs,vite,tailwind,bootstrap&theme=dark" /></p>
+  <img src="https://skillicons.dev/icons?i=react,angular,vue,vite,tailwind,bootstrap&theme=dark" /></p>
 <p align="center"><img src="https://api.iconify.design/lucide/server.svg?color=%23a855f7" width="16" align="center"/> <b>Backend</b><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,spring,laravel,django,dotnet&theme=dark" /></p>
 <p align="center"><img src="https://api.iconify.design/lucide/database.svg?color=%23a855f7" width="16" align="center"/> <b>Bases de datos y datos</b><br/>
@@ -92,29 +92,112 @@
   <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,ubuntu,linux,bash,powershell,npm&theme=dark" /></p>
 <p align="center"><img src="https://api.iconify.design/lucide/monitor-cog.svg?color=%23a855f7" width="16" align="center"/> <b>IDEs y herramientas</b><br/>
   <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,rider,androidstudio,postman,selenium,unity,arduino&theme=dark" /></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/WSL-0078D4?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge&logo=ngrok&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=zap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nessus-00C176?style=for-the-badge&logo=tenable&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Proteus-1C3D6E?style=for-the-badge&logo=circle&logoColor=white" />
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" />
-  <img src="https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel_avanzado-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white" />
-</p>
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
+
+### <img src="https://api.iconify.design/lucide/toolbox.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Herramientas que uso
+
+<p align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%23a855f7" width="16" align="center"/> <b>Ciberseguridad y redes</b></p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/kalilinux.svg?color=%23557C94" width="36" height="36" alt="Kali Linux"/><br/><sub>Kali Linux</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/metasploit.svg?color=%232596CD" width="36" height="36" alt="Metasploit"/><br/><sub>Metasploit</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/radar.svg?color=%2322d3ee" width="36" height="36" alt="Nmap"/><br/><sub>Nmap</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/zap.svg?color=%2300A1DE" width="36" height="36" alt="OWASP ZAP"/><br/><sub>OWASP ZAP</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/shield-alert.svg?color=%2300C176" width="36" height="36" alt="Nessus"/><br/><sub>Nessus</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/torbrowser.svg?color=%239b59d0" width="36" height="36" alt="Tor"/><br/><sub>Tor</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/protonvpn.svg?color=%238B5CF6" width="36" height="36" alt="Proton VPN"/><br/><sub>Proton VPN</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/cisco.svg?color=%231BA0D7" width="36" height="36" alt="Packet Tracer"/><br/><sub>Packet Tracer</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/terminal-square.svg?color=%23e2e8f0" width="36" height="36" alt="PuTTY"/><br/><sub>PuTTY</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/virtualbox.svg?color=%232F61B4" width="36" height="36" alt="VirtualBox"/><br/><sub>VirtualBox</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/proxmox.svg?color=%23E57000" width="36" height="36" alt="Proxmox"/><br/><sub>Proxmox</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/server-cog.svg?color=%230078D4" width="36" height="36" alt="Hyper-V"/><br/><sub>Hyper-V</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="https://api.iconify.design/lucide/chart-pie.svg?color=%23a855f7" width="16" align="center"/> <b>Datos y BI</b></p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/oracle.svg" width="36" height="36" alt="Oracle SQL"/><br/><sub>Oracle SQL</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/microsoftsqlserver.svg" width="36" height="36" alt="SQL Server"/><br/><sub>SQL Server</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/microsoft-power-bi.svg" width="36" height="36" alt="Power BI"/><br/><sub>Power BI</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" width="36" height="36" alt="Excel"/><br/><sub>Excel</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/knime.svg?color=%23FDD800" width="36" height="36" alt="KNIME"/><br/><sub>KNIME</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/jupyter.svg" width="36" height="36" alt="Jupyter"/><br/><sub>Jupyter</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/spyderide.svg?color=%23FF0000" width="36" height="36" alt="Spyder"/><br/><sub>Spyder</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/apache-spark.svg" width="36" height="36" alt="Apache Spark"/><br/><sub>Apache Spark</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/mysql-icon.svg" width="36" height="36" alt="MySQL Workbench"/><br/><sub>MySQL Workbench</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/postgresql.svg" width="36" height="36" alt="pgAdmin"/><br/><sub>pgAdmin</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/mongodb-icon.svg" width="36" height="36" alt="MongoDB Compass"/><br/><sub>MongoDB Compass</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/dbeaver.svg?color=%23c8a26b" width="36" height="36" alt="DBeaver"/><br/><sub>DBeaver</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="https://api.iconify.design/lucide/cpu.svg?color=%23a855f7" width="16" align="center"/> <b>Electrónica y simulación</b></p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/arduino.svg" width="36" height="36" alt="Arduino"/><br/><sub>Arduino</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/circuit-board.svg?color=%2338bdf8" width="36" height="36" alt="Proteus"/><br/><sub>Proteus</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/kicad.svg?color=%235A8FE8" width="36" height="36" alt="KiCad"/><br/><sub>KiCad</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/matlab.svg" width="36" height="36" alt="MATLAB"/><br/><sub>MATLAB</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/sun.svg?color=%23facc15" width="36" height="36" alt="HOMER Pro"/><br/><sub>HOMER Pro</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/unity.svg?color=%23ffffff" width="36" height="36" alt="Unity"/><br/><sub>Unity</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="https://api.iconify.design/lucide/pen-tool.svg?color=%23a855f7" width="16" align="center"/> <b>Modelado y diseño</b></p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/figma.svg" width="36" height="36" alt="Figma"/><br/><sub>Figma</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/notion.svg?color=%23ffffff" width="36" height="36" alt="Notion"/><br/><sub>Notion</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/diagramsdotnet.svg?color=%23F08705" width="36" height="36" alt="draw.io"/><br/><sub>draw.io</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/shapes.svg?color=%23f472b6" width="36" height="36" alt="StarUML"/><br/><sub>StarUML</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/network.svg?color=%23a78bfa" width="36" height="36" alt="Dia"/><br/><sub>Dia</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/workflow.svg?color=%2334d399" width="36" height="36" alt="PSeInt"/><br/><sub>PSeInt</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/clapperboard.svg?color=%23ffffff" width="36" height="36" alt="CapCut"/><br/><sub>CapCut</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/obsstudio.svg?color=%23ffffff" width="36" height="36" alt="OBS Studio"/><br/><sub>OBS Studio</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%23a855f7" width="16" align="center"/> <b>IA y productividad</b></p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="36" height="36" alt="Claude Code"/><br/><sub>Claude Code</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/openai-icon.svg?color=%23ffffff" width="36" height="36" alt="ChatGPT / Codex"/><br/><sub>ChatGPT / Codex</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/cursor.svg?color=%23ffffff" width="36" height="36" alt="Cursor"/><br/><sub>Cursor</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/githubcopilot.svg?color=%23ffffff" width="36" height="36" alt="GitHub Copilot"/><br/><sub>GitHub Copilot</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" width="36" height="36" alt="Antigravity"/><br/><sub>Antigravity</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/lucide/ghost.svg?color=%23a855f7" width="36" height="36" alt="Kiro"/><br/><sub>Kiro</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/powerautomate.svg?color=%230066FF" width="36" height="36" alt="Power Automate"/><br/><sub>Power Automate</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/microsoft-icon.svg" width="36" height="36" alt="Microsoft 365"/><br/><sub>Microsoft 365</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/microsoft-teams.svg" width="36" height="36" alt="Teams"/><br/><sub>Teams</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/slack-icon.svg" width="36" height="36" alt="Slack"/><br/><sub>Slack</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/postman-icon.svg" width="36" height="36" alt="Postman"/><br/><sub>Postman</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/docker-icon.svg" width="36" height="36" alt="Docker Desktop"/><br/><sub>Docker Desktop</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="https://api.iconify.design/lucide/server.svg?color=%23a855f7" width="16" align="center"/> <b>Web, entorno y servidores</b></p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%23ffffff" width="36" height="36" alt="Next.js"/><br/><sub>Next.js</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/microsoft-windows-icon.svg" width="36" height="36" alt="Windows"/><br/><sub>Windows</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/ubuntu.svg" width="36" height="36" alt="Ubuntu / WSL"/><br/><sub>Ubuntu / WSL</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/xampp.svg" width="36" height="36" alt="XAMPP"/><br/><sub>XAMPP</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/ngrok.svg?color=%23ffffff" width="36" height="36" alt="ngrok"/><br/><sub>ngrok</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/podman.svg" width="36" height="36" alt="Podman"/><br/><sub>Podman</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/anaconda.svg" width="36" height="36" alt="Anaconda"/><br/><sub>Anaconda</sub></td>
+  </tr>
+</table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
