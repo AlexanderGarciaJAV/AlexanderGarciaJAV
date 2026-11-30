@@ -26,7 +26,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
-<img align="right" src="./assets/javier-oficina.png" width="280" alt="Javier García"/>
+<img align="right" src="./assets/javier-elegante.png" width="280" alt="Javier García"/>
 
 ### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Sobre mí
 
@@ -56,7 +56,7 @@
 <table align="center">
   <tr>
     <td align="center" width="38%">
-      <img src="./assets/javier-waiify.png" width="230" alt="Javier García, cofundador de Waiify AI"/>
+      <img src="./assets/javier-elegante.png" width="230" alt="Javier García, cofundador de Waiify AI"/>
       <br/><b>Javier García</b><br/><sub>Cofundador · Full-Stack</sub>
     </td>
     <td align="center">
