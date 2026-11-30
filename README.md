@@ -99,7 +99,7 @@
 <p align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%23a855f7" width="16" align="center"/> <b>Ciberseguridad y redes</b></p>
 <table align="center">
   <tr>
-    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/kalilinux.svg?color=%23557C94" width="36" height="36" alt="Kali Linux"/><br/><sub>Kali Linux</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/kalilinux.svg?color=%23367BF0" width="36" height="36" alt="Kali Linux"/><br/><sub>Kali Linux</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/metasploit.svg?color=%232596CD" width="36" height="36" alt="Metasploit"/><br/><sub>Metasploit</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/lucide/radar.svg?color=%2322d3ee" width="36" height="36" alt="Nmap"/><br/><sub>Nmap</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/zap.svg?color=%2300A1DE" width="36" height="36" alt="OWASP ZAP"/><br/><sub>OWASP ZAP</sub></td>
@@ -128,8 +128,8 @@
   </tr>
   <tr>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/spyderide.svg?color=%23FF0000" width="36" height="36" alt="Spyder"/><br/><sub>Spyder</sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/logos/apache-spark.svg" width="36" height="36" alt="Apache Spark"/><br/><sub>Apache Spark</sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/logos/mysql-icon.svg" width="36" height="36" alt="MySQL Workbench"/><br/><sub>MySQL Workbench</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/apachespark.svg?color=%23E25A1C" width="36" height="36" alt="Apache Spark"/><br/><sub>Apache Spark</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/mysql.svg?color=%2338bdf8" width="36" height="36" alt="MySQL Workbench"/><br/><sub>MySQL Workbench</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/logos/postgresql.svg" width="36" height="36" alt="pgAdmin"/><br/><sub>pgAdmin</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/logos/mongodb-icon.svg" width="36" height="36" alt="MongoDB Compass"/><br/><sub>MongoDB Compass</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/dbeaver.svg?color=%23c8a26b" width="36" height="36" alt="DBeaver"/><br/><sub>DBeaver</sub></td>
