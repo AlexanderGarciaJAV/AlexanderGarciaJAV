@@ -168,7 +168,7 @@
 <table align="center">
   <tr>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="36" height="36" alt="Claude Code"/><br/><sub>Claude Code</sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/logos/openai-icon.svg?color=%23ffffff" width="36" height="36" alt="ChatGPT / Codex"/><br/><sub>ChatGPT / Codex</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/ri/openai-fill.svg?color=%23ffffff" width="36" height="36" alt="ChatGPT / Codex"/><br/><sub>ChatGPT / Codex</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/cursor.svg?color=%23ffffff" width="36" height="36" alt="Cursor"/><br/><sub>Cursor</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/githubcopilot.svg?color=%23ffffff" width="36" height="36" alt="GitHub Copilot"/><br/><sub>GitHub Copilot</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" width="36" height="36" alt="Antigravity"/><br/><sub>Antigravity</sub></td>
