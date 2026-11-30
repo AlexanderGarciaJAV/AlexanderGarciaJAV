@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Hola%2C+soy+Javier+Garc%C3%ADa;Fundador+de+Waiify;Full+Stack+Developer;Big+Data+%C2%B7+Cloud+%C2%B7+Bases+de+Datos;React+%7C+Node.js+%7C+Java+%7C+Python+%7C+C%23;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Hola%2C+soy+Javier+Garc%C3%ADa;Cofundador+de+Waiify+AI;Full+Stack+Developer;Big+Data+%C2%B7+Cloud+%C2%B7+Bases+de+Datos;React+%7C+Node.js+%7C+Java+%7C+Python+%7C+C%23;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,9 +19,9 @@
 
 ### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Sobre mí
 
-**Fundador de [Waiify](https://waiify.com)** y **Desarrollador Full-Stack** de San Alberto, Cesar, Colombia, creando soluciones escalables, seguras y orientadas al usuario.
+**Desarrollador Full-Stack** y cofundador de **[Waiify AI](https://waiify.com)** de San Alberto, Cesar, Colombia, creando soluciones escalables, seguras y orientadas al usuario.
 
-- <img src="https://api.iconify.design/lucide/bot.svg?color=%23a855f7" width="18" align="center"/> &nbsp;**Fundador de [Waiify](https://waiify.com)**: agentes conversacionales con IA que hablan y venden por voz para empresas de LATAM
+- <img src="./assets/waiify-icon.png" width="18" align="center"/> &nbsp;**Uno de los fundadores de [Waiify AI](https://waiify.com)**: agentes conversacionales con IA que hablan y venden por voz para empresas de LATAM
 - <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a855f7" width="18" align="center"/> &nbsp;**Ingeniería de Sistemas – UNAD**, décimo semestre: a punto de graduarme
 - <img src="https://api.iconify.design/lucide/badge-check.svg?color=%23a855f7" width="18" align="center"/> &nbsp;**Tecnólogo en Análisis y Desarrollo de Software – SENA**
 - <img src="https://api.iconify.design/lucide/briefcase.svg?color=%23a855f7" width="18" align="center"/> &nbsp;+1 año como **Full-Stack Developer y Soporte** (remoto, México) y freelance Frontend desde 2021
@@ -89,11 +89,13 @@
 ### <img src="https://api.iconify.design/lucide/rocket.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Proyectos destacados
 
 <p align="center">
+  <a href="https://waiify.com"><img src="./assets/waiify-logo.png" width="140" alt="Waiify AI logo"/></a>
+  <br/>
   <a href="https://waiify.com">
-    <img src="https://img.shields.io/badge/WAIIFY-Agentes_conversacionales_con_IA_para_LATAM-a855f7?style=for-the-badge&labelColor=0d1117" alt="Waiify" />
+    <img src="https://img.shields.io/badge/WAIIFY_AI-Agentes_conversacionales_con_IA_para_LATAM-a855f7?style=for-the-badge&labelColor=0d1117" alt="Waiify" />
   </a>
   <br/>
-  <sub>Soy fundador de <b>Waiify</b>, plataforma SaaS de <b>empleados digitales con IA</b> para empresas latinoamericanas: agentes de voz y WhatsApp que llaman, atienden, cobran y agendan. <a href="https://waiify.com">waiify.com</a></sub>
+  <sub>Soy uno de los fundadores de <b>Waiify AI</b>, plataforma SaaS de <b>empleados digitales con IA</b> para empresas latinoamericanas: agentes de voz y WhatsApp que llaman, atienden, cobran y agendan. <a href="https://waiify.com">waiify.com</a></sub>
   <br/><br/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
