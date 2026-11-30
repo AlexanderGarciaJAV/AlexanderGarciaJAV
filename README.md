@@ -17,6 +17,7 @@
   <a href="https://waiify.com" title="Waiify AI"><img src="./assets/waiify-icon.png" width="44" alt="Waiify AI"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/javieralexandergarcia" title="LinkedIn"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%2306b6d4" width="40" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://alexandergarciajav.github.io/CVJavierGarcia/" title="Portafolio"><img src="https://api.iconify.design/lucide/globe.svg?color=%23a855f7" width="40" alt="Portafolio"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:javiergarcia200418@gmail.com" title="javiergarcia200418@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%2322c55e" width="40" alt="Correo"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/AlexanderGarciaJAV?tab=repositories" title="Repositorios"><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%23ec4899" width="40" alt="Repositorios"/></a>
 </p>
 
