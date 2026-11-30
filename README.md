@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Hola%2C+soy+Javier+Garc%C3%ADa;Fundador+de+Waiify+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%9A%80;Big+Data+%C2%B7+Cloud+%C2%B7+Bases+de+Datos;React+%7C+Node.js+%7C+Java+%7C+Python+%7C+C%23;Siempre+aprendiendo+algo+nuevo+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Hola%2C+soy+Javier+Garc%C3%ADa;Fundador+de+Waiify;Full+Stack+Developer;Big+Data+%C2%B7+Cloud+%C2%B7+Bases+de+Datos;React+%7C+Node.js+%7C+Java+%7C+Python+%7C+C%23;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,19 +17,19 @@
 
 <img align="right" src="./assets/avatar.png" width="300" alt="Developer"/>
 
-### 🧑‍💻 Sobre mí
+### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Sobre mí
 
-**Cofundador de [Waiify](https://waiify.com)** 🚀 y **Desarrollador Full-Stack** de San Alberto, Cesar 🇨🇴, creando soluciones escalables, seguras y orientadas al usuario.
+**Fundador de [Waiify](https://waiify.com)** y **Desarrollador Full-Stack** de San Alberto, Cesar, Colombia, creando soluciones escalables, seguras y orientadas al usuario.
 
-- 🤖 **Fundador de [Waiify](https://waiify.com)**: agentes conversacionales con IA que hablan y venden por voz para empresas de LATAM
-- 🎓 **Ingeniería de Sistemas – UNAD**, décimo semestre: ¡a punto de graduarme! 🎉
-- 🧾 **Tecnólogo en Análisis y Desarrollo de Software – SENA**
-- 💼 +1 año como **Full-Stack Developer y Soporte** (remoto, México) y freelance Frontend desde 2021
-- 🔭 Trabajando en **Microbasureros Urbanos** (React + Node.js + MySQL)
-- 📊 Me apasionan el **Big Data**, el **Cloud** y las **bases de datos** (MySQL, MongoDB, Oracle)
-- 🧩 Scrum · Kanban · MVC · API RESTful · Git
-- 📚 Oracle Next Education · Cisco Networking Academy · Misión TIC 2022 · Platzi
-- 🌎 Español nativo · Inglés intermedio
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%23a855f7" width="18" align="center"/> &nbsp;**Fundador de [Waiify](https://waiify.com)**: agentes conversacionales con IA que hablan y venden por voz para empresas de LATAM
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a855f7" width="18" align="center"/> &nbsp;**Ingeniería de Sistemas – UNAD**, décimo semestre: a punto de graduarme
+- <img src="https://api.iconify.design/lucide/badge-check.svg?color=%23a855f7" width="18" align="center"/> &nbsp;**Tecnólogo en Análisis y Desarrollo de Software – SENA**
+- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%23a855f7" width="18" align="center"/> &nbsp;+1 año como **Full-Stack Developer y Soporte** (remoto, México) y freelance Frontend desde 2021
+- <img src="https://api.iconify.design/lucide/telescope.svg?color=%23a855f7" width="18" align="center"/> &nbsp;Trabajando en **Microbasureros Urbanos** (React + Node.js + MySQL)
+- <img src="https://api.iconify.design/lucide/database.svg?color=%23a855f7" width="18" align="center"/> &nbsp;Me apasionan el **Big Data**, el **Cloud** y las **bases de datos** (MySQL, MongoDB, Oracle)
+- <img src="https://api.iconify.design/lucide/workflow.svg?color=%23a855f7" width="18" align="center"/> &nbsp;Scrum · Kanban · MVC · API RESTful · Git
+- <img src="https://api.iconify.design/lucide/book-open.svg?color=%23a855f7" width="18" align="center"/> &nbsp;Oracle Next Education · Cisco Networking Academy · Misión TIC 2022 · Platzi
+- <img src="https://api.iconify.design/lucide/globe.svg?color=%23a855f7" width="18" align="center"/> &nbsp;Español nativo · Inglés intermedio
 
 <p>
   <a href="https://www.linkedin.com/in/javieralexandergarcia"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -40,7 +40,7 @@
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Tecnologías y herramientas
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,vue,nextjs,tailwind,bootstrap&perline=10" />
@@ -61,7 +61,7 @@
 
 ---
 
-### 📈 Estadísticas de GitHub
+### <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Estadísticas de GitHub
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=AlexanderGarciaJAV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=es" />
@@ -78,7 +78,7 @@
 
 ---
 
-### 🏆 Trofeos
+### <img src="https://api.iconify.design/lucide/trophy.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Trofeos
 
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=AlexanderGarciaJAV&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
@@ -86,14 +86,14 @@
 
 ---
 
-### 🚀 Proyectos destacados
+### <img src="https://api.iconify.design/lucide/rocket.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Proyectos destacados
 
 <p align="center">
   <a href="https://waiify.com">
-    <img src="https://img.shields.io/badge/🤖_WAIIFY-Agentes_conversacionales_con_IA_para_LATAM-a855f7?style=for-the-badge&labelColor=0d1117" alt="Waiify" />
+    <img src="https://img.shields.io/badge/WAIIFY-Agentes_conversacionales_con_IA_para_LATAM-a855f7?style=for-the-badge&labelColor=0d1117" alt="Waiify" />
   </a>
   <br/>
-  <sub>Soy fundador de <b>Waiify</b>, plataforma SaaS de <b>empleados digitales con IA</b> para empresas latinoamericanas: agentes de voz y WhatsApp que llaman, atienden, cobran y agendan. 👉 <a href="https://waiify.com">waiify.com</a></sub>
+  <sub>Soy fundador de <b>Waiify</b>, plataforma SaaS de <b>empleados digitales con IA</b> para empresas latinoamericanas: agentes de voz y WhatsApp que llaman, atienden, cobran y agendan. <a href="https://waiify.com">waiify.com</a></sub>
   <br/><br/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
@@ -115,7 +115,7 @@
 
 ---
 
-### 🐍 Mis contribuciones
+### <img src="https://api.iconify.design/lucide/activity.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Mis contribuciones
 
 <p align="center">
   <picture>
