@@ -15,7 +15,7 @@
 
 ---
 
-<img align="right" src="./assets/avatar.png" width="300" alt="Developer"/>
+<img align="right" src="./assets/foto-perfil-circular.png" width="280" alt="Javier García"/>
 
 ### <img src="https://api.iconify.design/lucide/user-round.svg?color=%23a855f7" width="26" align="center"/> &nbsp;Sobre mí
 
